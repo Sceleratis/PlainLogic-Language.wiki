@@ -1,0 +1,1 @@
+PlainLogic 0.3 · [Home](https://github.com/Sceleratis/PlainLogic-Language/wiki/Home) · [Implementation source](https://github.com/Sceleratis/PlainLogic-Language/tree/4319f11) · [Validation limits](https://github.com/Sceleratis/PlainLogic-Language/wiki/Validation-and-Troubleshooting)
